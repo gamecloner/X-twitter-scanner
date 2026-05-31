@@ -1,0 +1,21 @@
+# ==============================================================================
+# Twitter Crypto Giveaway Scanner Bot — Python Dependencies
+# ==============================================================================
+
+# Twitter scraping (free, no API key needed)
+twikit>=2.0.0
+
+# Twitter official API (optional paid fallback)
+tweepy>=4.14.0
+
+# Telegram bot framework (async)
+python-telegram-bot>=20.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Task scheduling
+apscheduler>=3.10.0
+
+# Async SQLite for persistence
+aiosqlite>=0.19.0

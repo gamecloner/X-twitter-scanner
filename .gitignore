@@ -1,0 +1,45 @@
+# ==============================================================================
+# Twitter Crypto Giveaway Scanner Bot — .gitignore
+# ==============================================================================
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Database
+*.db
+*.db-journal
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Twikit session cookies
+cookies.json
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
